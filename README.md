@@ -57,4 +57,4 @@ Added a "Hold Fire" button to prevent the RazorCrest from automatically engaging
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/Razorcrest?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3040139485) | tags: bounty hunter, srts
+[![Image](https://img.shields.io/github/v/release/emipa606/Razorcrest?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3040139485) | bounty hunter, srts

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Razorcrest (Continued) analysis</title>
+</head>
+<body>
+<h1>Razorcrest (Continued) analysis</h1>
+<h2 id="recommendations">Recommendations</h2>
+<h3 id="title-ensure-available-method-checks-for-valid-target">Title: Ensure <code>Available</code> Method Checks for Valid Target</h3>
+<p><strong>Implementation Idea:</strong> In <code>Verb_LaunchProjectile</code>, ensure that the <code>Available</code> method checks for a valid target before allowing the verb to be used.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-optimize-tick-method-for-performance">Title: Optimize <code>Tick</code> Method for Performance</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, optimize the <code>Tick</code> method to reduce unnecessary computations or checks.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-improve-trycastshot-method-reliability">Title: Improve <code>TryCastShot</code> Method Reliability</h3>
+<p><strong>Implementation Idea:</strong> In <code>Verb_Shoot</code> and <code>Verb_LaunchProjectile</code>, review the <code>TryCastShot</code> method to ensure it handles edge cases and potential null references gracefully.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-enhance-claimableby-method-for-accuracy">Title: Enhance <code>ClaimableBy</code> Method for Accuracy</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, enhance the <code>ClaimableBy</code> method to accurately determine if the ship can be claimed by a given pawn.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-validate-extractshell-method-logic">Title: Validate <code>extractShell</code> Method Logic</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, validate the logic in the <code>extractShell</code> method to ensure it correctly extracts shells and handles any potential issues.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-optimize-highlightfieldradiusaroundtarget-method">Title: Optimize <code>HighlightFieldRadiusAroundTarget</code> Method</h3>
+<p><strong>Implementation Idea:</strong> In <code>Verb_LaunchProjectile</code>, optimize the <code>HighlightFieldRadiusAroundTarget</code> method to improve rendering performance.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-ensure-tryfindnewtarget-method-consistency">Title: Ensure <code>tryFindNewTarget</code> Method Consistency</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, ensure that the <code>tryFindNewTarget</code> method consistently finds valid targets and handles any failures gracefully.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-improve-onattackedtarget-method-efficiency">Title: Improve <code>OnAttackedTarget</code> Method Efficiency</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, improve the <code>OnAttackedTarget</code> method to handle incoming attacks more efficiently and accurately.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-validate-preapplydamage-method-logic">Title: Validate <code>PreApplyDamage</code> Method Logic</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, validate the logic in the <code>PreApplyDamage</code> method to ensure it correctly applies damage and handles any potential issues.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-optimize-drawextraselectionoverlays-method">Title: Optimize <code>DrawExtraSelectionOverlays</code> Method</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, optimize the <code>DrawExtraSelectionOverlays</code> method to improve rendering performance and reduce visual clutter.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-ensure-getgizmos-method-returns-complete-gizmos-list">Title: Ensure <code>GetGizmos</code> Method Returns Complete Gizmos List</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, ensure that the <code>GetGizmos</code> method returns a complete and accurate list of gizmos for the ship.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-improve-spawnsetup-method-reliability">Title: Improve <code>SpawnSetup</code> Method Reliability</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, improve the <code>SpawnSetup</code> method to ensure the ship is correctly set up when spawned, handling any potential issues.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-validate-threatdisabled-method-logic">Title: Validate <code>ThreatDisabled</code> Method Logic</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, validate the logic in the <code>ThreatDisabled</code> method to ensure it correctly determines if the ship's threat is disabled.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-optimize-updategunverbs-method-performance">Title: Optimize <code>updateGunVerbs</code> Method Performance</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, optimize the <code>updateGunVerbs</code> method to improve performance and reduce unnecessary computations.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-ensure-resetcurrenttarget-method-resets-properly">Title: Ensure <code>resetCurrentTarget</code> Method Resets Properly</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, ensure that the <code>resetCurrentTarget</code> method correctly resets the current target, handling any potential issues.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-validate-resetforcedtarget-method-logic">Title: Validate <code>resetForcedTarget</code> Method Logic</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, validate the logic in the <code>resetForcedTarget</code> method to ensure it correctly resets the forced target.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-optimize-beginburst-method-performance">Title: Optimize <code>beginBurst</code> Method Performance</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, optimize the <code>beginBurst</code> method to improve performance and reduce unnecessary computations.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-ensure-burstcomplete-method-completes-properly">Title: Ensure <code>burstComplete</code> Method Completes Properly</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, ensure that the <code>burstComplete</code> method correctly completes the burst, handling any potential issues.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-validate-isvalidtarget-method-logic">Title: Validate <code>isValidTarget</code> Method Logic</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, validate the logic in the <code>isValidTarget</code> method to ensure it correctly determines if a target is valid.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-optimize-makegun-method-performance">Title: Optimize <code>makeGun</code> Method Performance</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, optimize the <code>makeGun</code> method to improve performance and reduce unnecessary computations.
+<strong>Confidence:</strong> Medium
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+<h3 id="title-ensure-orderattack-method-orders-correctly">Title: Ensure <code>OrderAttack</code> Method Orders Correctly</h3>
+<p><strong>Implementation Idea:</strong> In <code>ShipWithTurret</code>, ensure that the <code>OrderAttack</code> method correctly orders the ship to attack a target.
+<strong>Confidence:</strong> High
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+
+</body>
+</html>

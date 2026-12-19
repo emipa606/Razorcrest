@@ -28,6 +28,8 @@ Internal power plant: 2,500w</RazorcrestSTARWARS.description>
   <RazorcrestSTARWARS.comps.CompRefuelable.fuelGizmoLabel>Hyperspace Containment</RazorcrestSTARWARS.comps.CompRefuelable.fuelGizmoLabel>
   <!-- EN: Hyperspace Containment -->
   <RazorcrestSTARWARS.comps.CompRefuelable.fuelLabel>Hyperspace Containment</RazorcrestSTARWARS.comps.CompRefuelable.fuelLabel>
+  <!-- EN: {0} is ready to launch again. -->
+  <RazorcrestSTARWARS.comps.CompLaunchable.cooldownEndedMessage>{0} is ready to launch again.</RazorcrestSTARWARS.comps.CompLaunchable.cooldownEndedMessage>
   <!-- EN: razorcrest active -->
   <RazorcrestSTARWARS_Active.label>razorcrest active</RazorcrestSTARWARS_Active.label>
   <!-- EN: razorcrest Bombing -->

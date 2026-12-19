@@ -36,9 +36,9 @@ public class ShipWithTurret : Building_PassengerShuttle, IAttackTarget, IAttackT
 
     private CompInitiatable initiatableComp;
 
-    private LocalTargetInfo lastAttackedTarget;
-
     private int lastAttackTargetTick;
+
+    private LocalTargetInfo lastAttackedTarget;
 
     private CompMannable mannableComp;
 
